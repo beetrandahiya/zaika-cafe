@@ -1,0 +1,22 @@
+{
+"brasserie":{"n":1,"name":"The brasserie","disp":"bodoni","text":"figtree","c":{"bg":"#14264A","a":"#D8B25C","b":"#D8B25C","paper":"#F8F1E6","ink":"#14264A","pop":"#EDB4A2"},
+ "shop":{"wall":"brick","wallc":"#8A4A36","front":"#14264A","sign":"brass","fascia":"panel","layout":"C","awning":{"c":["#EDB4A2"],"drop":0.95},"floor":"checker","lamps":"globe","blade":true,"plants":"box","seat":"bistro","sky":"dusk"}},
+"script":{"n":2,"name":"The signature","disp":"norican","text":"outfit","c":{"bg":"#5A1020","a":"#F0CF8E","b":"#F0CF8E","paper":"#F8EFE2","ink":"#5A1020","pop":"#D98C5F"},
+ "shop":{"wall":"plaster","wallc":"#E9DDCB","front":"#5A1020","sign":"halo","fascia":"wide","layout":"L","floor":"wood","lamps":"dome","blade":true,"plants":"olive","seat":"bench","sky":"dusk"}},
+"deco":{"n":3,"name":"The deco house","disp":"poiret","text":"josefin","c":{"bg":"#F7C234","a":"#16130F","b":"#16130F","paper":"#FFF6DE","ink":"#16130F","pop":"#C2452D"},
+ "shop":{"wall":"plaster","wallc":"#F1E6CF","front":"#16130F","fasc":"#F7C234","sign":"black","fascia":"step","layout":"C","floor":"checker","lamps":"globe","blade":true,"plants":"box","seat":"bistro","sky":"day","tile":"#F7C234"}},
+"wide":{"n":4,"name":"The day cafe","disp":"unbounded","text":"outfit","c":{"bg":"#1C3FDC","a":"#FFFFFF","b":"#FFD84A","paper":"#FFFFFF","ink":"#1C3FDC","pop":"#FFD84A"},
+ "shop":{"wall":"concrete","wallc":"#C9C6BF","front":"#EDEBE6","fasc":"#1C3FDC","sign":"lit","fascia":"box","layout":"R","floor":"terrazzo","lamps":"disc","blade":true,"plants":"olive","seat":"bench","sky":"day","tile":"#FFFFFF"}},
+"block":{"n":5,"name":"The letter block","disp":"archivoblack","text":"hanken","c":{"bg":"#14452F","a":"#F6EFDF","b":"#E08A3C","paper":"#F6EFDF","ink":"#14452F","pop":"#E08A3C"},
+ "shop":{"wall":"brick","wallc":"#C8B9A2","front":"#14452F","sign":"cream","fascia":"stack","layout":"L","floor":"wood","lamps":"dome","blade":false,"plants":"olive","seat":"bistro","sky":"day","tile":"#14452F"}},
+"bar":{"n":6,"name":"The corner bar","disp":"bevan","text":"instrument","c":{"bg":"#FFFCF4","a":"#C71F1D","b":"#141414","paper":"#FFFCF4","ink":"#141414","pop":"#C71F1D"},
+ "shop":{"wall":"plaster","wallc":"#D9CDB8","front":"#B91A1A","fasc":"#FFFCF4","sign":"red","fascia":"check","layout":"R","awning":{"c":["#C71F1D","#FFFCF4"],"drop":0.8},"floor":"checker","lamps":"globe","blade":false,"plants":"box","seat":"bistro","sky":"day","tile":"#FFFCF4"}},
+"roundel":{"n":7,"name":"The seal","disp":"young","text":"figtree","c":{"bg":"#2A211C","a":"#F4EADB","b":"#D98B4A","paper":"#F4EADB","ink":"#2A211C","pop":"#C9743A"},
+ "shop":{"wall":"brick","wallc":"#3A322D","front":"#2A211C","fasc":"wood","sign":"cream","fascia":"panel","layout":"C","floor":"wood","lamps":"dome","blade":true,"plants":"olive","seat":"bench","sky":"dusk"}},
+"bakery":{"n":8,"name":"The bakehouse","disp":"sansita","text":"hanken","c":{"bg":"#4A2318","a":"#FBF0D9","b":"#F0B26B","paper":"#FBF0D9","ink":"#4A2318","pop":"#DB2B30"},
+ "shop":{"wall":"plaster","wallc":"#FBF0D9","front":"#4A2318","fasc":"#FBF0D9","sign":"brown","fascia":"arch","layout":"C","awning":{"c":["#DB2B30","#FBF0D9"],"drop":0.75},"floor":"checker","lamps":"globe","blade":false,"plants":"box","seat":"bench","sky":"day","tile":"#E3B07C"}},
+"diner":{"n":9,"name":"The diner","disp":"racing","text":"figtree","c":{"bg":"#0C5F63","a":"#FFF4DF","b":"#F2643D","paper":"#FFF4DF","ink":"#0C5F63","pop":"#F2643D"},
+ "shop":{"wall":"plaster","wallc":"#D8CDBB","front":"steel","fasc":"#0C5F63","sign":"lit","fascia":"diner","layout":"C","floor":"checker","lamps":"disc","blade":false,"plants":"none","seat":"stools","sky":"dusk","tile":"#0C5F63"}},
+"tall":{"n":10,"name":"The big sign","disp":"leaguegothic","text":"instrument","c":{"bg":"#EE4F1C","a":"#FFF5E6","b":"#FFF5E6","paper":"#FFF5E6","ink":"#3B1028","pop":"#3B1028"},
+ "shop":{"wall":"plaster","wallc":"#EFE4D4","front":"#EE4F1C","sign":"cream","fascia":"tall","layout":"R","floor":"terrazzo","lamps":"dome","blade":true,"plants":"olive","seat":"bistro","sky":"day","tile":"#EE4F1C"}}
+}
