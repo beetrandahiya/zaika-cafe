@@ -36,9 +36,10 @@ POST = None
 if style == 'balloon':
     world('#ffd9ec', 1.0); M = [mat('#FF1470', metal=1, rough=.1)]; Y = mat('#FFC400', metal=1, rough=.12)
     W('bagel', M, track=-.02, depth=.46, wrinkle=.38, seam=6, rot=.1, jig=.03, zj=.1); plane(-2.2, mat('#00B4F5', rough=.6)).visible_glossy = False
-    got = []; want = {'hero': 9, 'post': 9, 'icon': 3, 'wrap': 6}[kind]
+    got = []; want = {'hero': 9, 'post': 6, 'icon': 3, 'wrap': 6}[kind]
     for _ in range(400):
         r = rnd.uniform(.16, .42); q = (rnd.uniform(-5, 5), CY + rnd.choice((-1, 1)) * (TH / 2 + .15 + rnd.uniform(0, .6)), rnd.uniform(-1.4, -.6))
+        if kind == 'post': q = (rnd.choice((-1, 1)) * rnd.uniform(3.7, 4.9), rnd.uniform(-3.2, 4.6), q[2])
         if len(got) < want and all(math.hypot(q[0] - a, q[1] - b) > r + c + .25 for a, b, c in got): got.append((q[0], q[1], r)); ball(q, r, Y)
     area((-5, 7, 7), 5, 700); area((7, 2, 5), 2, 260, '#fff3b0'); area((0, -9, 4), 7, 240, '#ff70c0'); cam(3, -7)
 
@@ -92,7 +93,7 @@ elif style == 'disco':
     area((-4, 7, 6), 4, 620, '#ffd0f0'); area((6, -4, 6), 3, 350, '#3f7bff'); cam(3, -9); POST = 'star'
 
 elif style == 'echo':
-    world('#ffffff', .7); im, res = frame_text('gasoek' if kind == 'hero' else 'gasoek', track=.03, lead=1.1, res={'hero': 70, 'post': 44, 'wrap': 50, 'icon': 50}[kind], fit=.93); h, w = im.shape; yy, xx = np.mgrid[0:h, 0:w]; ux, uy = (xx - w / 2) / res, (yy - h / 2) / res
+    world('#ffffff', .7); im, res = frame_text('LilitaOne-Regular', track=.03, lead=1.1, res={'hero': 70, 'post': 44, 'wrap': 50, 'icon': 50}[kind], fit=.93); h, w = im.shape; yy, xx = np.mgrid[0:h, 0:w]; ux, uy = (xx - w / 2) / res, (yy - h / 2) / res
     wx = xx + res * (.20 * np.sin(uy * 1.9 + .6) + .1 * np.sin(ux * 1.2)); wy = yy + res * (.34 * np.sin(ux * .95 + .4)); a = nd.map_coordinates(im, [wy, wx], order=1); d = nd.distance_transform_edt(a <= .5) / res; d = nd.gaussian_filter(d, 3 * res / 70) + .05 * np.sin(ux * 2.2 + uy * 3)
     pal = ['#FF2D16', '#FF8A00', '#FFD400', '#FF6FB5', '#1D2BFF']; step = .245; n = 17
     slab(a > .5, .0, .34, mat('#FFF6E5', rough=.2, coat=.6), w, h, res)
@@ -152,7 +153,7 @@ elif style == 'chrome':
     pal = ['#FF4A1C', '#FFF3DC', '#FF9ECF', '#1330FF', '#FFB400', '#00A88F']; A, d = swirl(2400, 2400, pal, 11, 2.4); lin = np.where(A <= .04045, A / 12.92, ((A + .055) / 1.055) ** 2.4); m = mat('#ffffff', rough=.12, coat=1, coatr=.03); I = imgtex(m, A); B = quad(22, 22, -1.0, m); kit.PAD[:] = [70, 120]; bpy.context.scene.view_settings.view_transform = 'Standard'
     N = m.node_tree.nodes; bi = bpy.data.images.new('b', 2400, 2400, float_buffer=True); hh = np.minimum(np.minimum(d, 1 - d) * 5, 1); hh = nd.gaussian_filter(np.sqrt(hh), 2.5); bi.pixels.foreach_set(np.dstack([hh[::-1]] * 3 + [np.ones_like(hh)]).astype('f').ravel()); bi.colorspace_settings.name = 'Non-Color'; bi.pack(); t = N.new('ShaderNodeTexImage'); t.image = bi; bp = N.new('ShaderNodeBump'); bp.inputs['Distance'].default_value = .16; bp.inputs['Strength'].default_value = .8; m.node_tree.links.new(t.outputs[0], bp.inputs['Height']); m.node_tree.links.new(bp.outputs[0], bsdf(m).inputs['Normal'])
     world('#ffffff', .9); Wd = bpy.context.scene.world.node_tree; e = Wd.nodes.new('ShaderNodeTexEnvironment'); hz = np.zeros((256, 512, 3)); yy = np.linspace(1, -1, 256)[:, None]; hz[:] = np.where(yy > .35, .95, np.where(yy > -.05, .75, .06))[:, :, None] * np.array([1, .98, .96]); hz[(np.abs(yy - .18) < .07)[:, 0]] = [.05, .06, .3]; ei = bpy.data.images.new('e', 512, 256, float_buffer=True); ei.pixels.foreach_set(np.dstack([hz[::-1], np.ones((256, 512))]).astype('f').ravel()); ei.pack(); e.image = ei; tc = Wd.nodes.new('ShaderNodeTexCoord'); mp = Wd.nodes.new('ShaderNodeMapping'); mp.inputs['Rotation'].default_value = (-math.pi / 2, 0, 0); Wd.links.new(tc.outputs['Generated'], mp.inputs[0]); Wd.links.new(mp.outputs[0], e.inputs[0]); Wd.links.new(e.outputs[0], next(n for n in Wd.nodes if n.type == 'BACKGROUND').inputs[0])
-    W('shrikhand', [mat('#F6F7FF', metal=1, rough=.03)], track=.03, depth=.3, rot=.03, lead=1.25); area((-5, 7, 7), 5, 900); area((0, 0, 14), 12, 700); area((6, -4, 6), 3, 150, '#ffd0a0'); cam(3, -6)
+    W('caprasimo', [mat('#F6F7FF', metal=1, rough=.03)], track=.03, depth=.3, rot=.03, lead=1.25); area((-5, 7, 7), 5, 900); area((0, 0, 14), 12, 700); area((6, -4, 6), 3, 150, '#ffd0a0'); cam(3, -6)
 
 render(out)
 if POST:
