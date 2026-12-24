@@ -1,0 +1,744 @@
+{
+ "currency": "INR",
+ "source": "printed menu photos sent 2026-12-24",
+ "sections": [
+  {
+   "group": "North Indian & Street Food",
+   "name": "Vada Pav",
+   "items": [
+    {
+     "name": "Mumbai Vada Pav",
+     "price": 59
+    },
+    {
+     "name": "Tandoori Cheese Vada Pav",
+     "price": 69
+    }
+   ]
+  },
+  {
+   "group": "South Indian",
+   "name": "Idli & Vada",
+   "items": [
+    {
+     "name": "Idli Sambar 2 Pcs",
+     "price": 79
+    },
+    {
+     "name": "Masala Idli Sambar 2 Pcs",
+     "price": 109
+    },
+    {
+     "name": "Medu Vada 2 Pcs",
+     "price": 89
+    },
+    {
+     "name": "Sambar Vada",
+     "price": 109
+    }
+   ]
+  },
+  {
+   "group": "South Indian",
+   "name": "Dosa",
+   "items": [
+    {
+     "name": "Butter Masala Dosa",
+     "price": 179
+    },
+    {
+     "name": "Cheese Masala Dosa",
+     "price": 189
+    },
+    {
+     "name": "Ghee Roast Dosa",
+     "price": 199
+    },
+    {
+     "name": "Masala Dosa",
+     "price": 129
+    },
+    {
+     "name": "Mysore Masala Dosa",
+     "price": 169
+    },
+    {
+     "name": "Onion Dosa",
+     "price": 129
+    },
+    {
+     "name": "Onion Masala Dosa",
+     "price": 159
+    },
+    {
+     "name": "Paneer Masala Dosa",
+     "price": 199
+    },
+    {
+     "name": "Paper Masala Dosa",
+     "price": 189
+    },
+    {
+     "name": "Plain Dosa",
+     "price": 99
+    },
+    {
+     "name": "Rava Masala Dosa",
+     "price": 169
+    },
+    {
+     "name": "Rava Plain Dosa",
+     "price": 109
+    }
+   ]
+  },
+  {
+   "group": "South Indian",
+   "name": "Uttapam",
+   "items": [
+    {
+     "name": "Cheese Uttapam",
+     "price": 149
+    },
+    {
+     "name": "Mix Veg Uttapam",
+     "price": 139
+    },
+    {
+     "name": "Onion Uttapam",
+     "price": 129
+    },
+    {
+     "name": "Plain Uttapam",
+     "price": 109
+    },
+    {
+     "name": "Tomato Uttapam",
+     "price": 129
+    }
+   ]
+  },
+  {
+   "group": "South Indian",
+   "name": "South Indian Combos",
+   "items": [
+    {
+     "name": "Masala Dosa + Filter Coffee",
+     "price": 189
+    }
+   ]
+  },
+  {
+   "group": "Cafe Specials",
+   "name": "Burgers",
+   "items": [
+    {
+     "name": "Aloo Patty Burger",
+     "price": 59
+    },
+    {
+     "name": "Cheese Masala Burger",
+     "price": 129
+    },
+    {
+     "name": "Cheesy Delight Burger",
+     "price": 109
+    },
+    {
+     "name": "Double Cheese Masala Burger",
+     "price": 149
+    },
+    {
+     "name": "Hot & Spicy Veggie Burger",
+     "price": 99
+    },
+    {
+     "name": "Jumbo Burger",
+     "price": 159
+    },
+    {
+     "name": "Paneer Burger",
+     "price": 129
+    },
+    {
+     "name": "Veggie Burger",
+     "price": 79
+    }
+   ]
+  },
+  {
+   "group": "Cafe Specials",
+   "name": "Pizzas",
+   "items": [
+    {
+     "name": "Cheese Corn Pizza",
+     "prices": {
+      "Regular": 169,
+      "Medium": 269,
+      "Large": 399
+     }
+    },
+    {
+     "name": "Delight Pizza",
+     "prices": {
+      "Regular": 179,
+      "Medium": 329,
+      "Large": 469
+     }
+    },
+    {
+     "name": "Farm Pizza",
+     "prices": {
+      "Regular": 179,
+      "Medium": 329,
+      "Large": 469
+     }
+    },
+    {
+     "name": "Green Pizza",
+     "prices": {
+      "Regular": 179,
+      "Medium": 329,
+      "Large": 469
+     }
+    },
+    {
+     "name": "Makhani Pasta Pizza",
+     "prices": {
+      "Regular": 199,
+      "Medium": 399,
+      "Large": 529
+     }
+    },
+    {
+     "name": "Margherita Pizza",
+     "prices": {
+      "Regular": 169,
+      "Medium": 269,
+      "Large": 389
+     }
+    },
+    {
+     "name": "Veg Deluxe Pizza",
+     "prices": {
+      "Regular": 199,
+      "Medium": 399,
+      "Large": 529
+     }
+    },
+    {
+     "name": "Corn Paneer Capsicum Pizza",
+     "price": 129
+    },
+    {
+     "name": "Onion Capsicum Jalapeno Pizza",
+     "price": 129
+    },
+    {
+     "name": "Onion Capsicum Pizza",
+     "price": 119
+    },
+    {
+     "name": "Onion Corn Pizza",
+     "price": 119
+    },
+    {
+     "name": "Onion Jalapeno Pizza",
+     "price": 119
+    },
+    {
+     "name": "Onion Paneer Capsicum Pizza",
+     "price": 129
+    },
+    {
+     "name": "Paneer Capsicum Tomato Pizza",
+     "price": 129
+    }
+   ]
+  },
+  {
+   "group": "Cafe Specials",
+   "name": "Pasta",
+   "items": [
+    {
+     "name": "Mix Sauce Pasta",
+     "price": 179
+    },
+    {
+     "name": "Red Sauce Pasta",
+     "price": 159
+    },
+    {
+     "name": "White Sauce Pasta",
+     "price": 169
+    }
+   ]
+  },
+  {
+   "group": "Cafe Specials",
+   "name": "Sandwiches",
+   "items": [
+    {
+     "name": "Cheese Corn Sandwich",
+     "price": 129
+    },
+    {
+     "name": "Cold Sandwich",
+     "price": 69
+    },
+    {
+     "name": "Jumbo Sandwich",
+     "price": 199
+    },
+    {
+     "name": "Mix Grilled Sandwich",
+     "price": 119
+    },
+    {
+     "name": "Paneer Patty Sandwich",
+     "price": 179
+    },
+    {
+     "name": "Paneer Sandwich",
+     "price": 149
+    },
+    {
+     "name": "Pizza Sandwich",
+     "price": 119
+    },
+    {
+     "name": "Veg Grilled Sandwich",
+     "price": 109
+    }
+   ]
+  },
+  {
+   "group": "Cafe Specials",
+   "name": "Wraps & Rolls",
+   "items": [
+    {
+     "name": "Cheese Patty Wrap",
+     "price": 159
+    },
+    {
+     "name": "Mumbai Vada Wrap",
+     "price": 129
+    },
+    {
+     "name": "Paneer Patty Wrap",
+     "price": 199
+    },
+    {
+     "name": "Paneer Tandoori Wrap",
+     "price": 169
+    },
+    {
+     "name": "Spicy Paneer Wrap",
+     "price": 189
+    }
+   ]
+  },
+  {
+   "group": "Cafe Specials",
+   "name": "Fries & Sides",
+   "items": [
+    {
+     "name": "Classic Fries",
+     "price": 99
+    },
+    {
+     "name": "Hot & Spicy Fries",
+     "price": 129
+    },
+    {
+     "name": "Loaded Fries",
+     "price": 139
+    },
+    {
+     "name": "Masala Fries",
+     "price": 109
+    },
+    {
+     "name": "Peri Peri Fries",
+     "price": 119
+    }
+   ]
+  },
+  {
+   "group": "Cafe Specials",
+   "name": "Garlic Bread & Bakes",
+   "items": [
+    {
+     "name": "Calzone Pocket",
+     "price": 129
+    },
+    {
+     "name": "Cheese Garlic Bread",
+     "price": 119
+    },
+    {
+     "name": "Paneer Pocket",
+     "price": 89
+    },
+    {
+     "name": "Pizza Puff",
+     "price": 99
+    },
+    {
+     "name": "Plain Garlic Bread",
+     "price": 119
+    },
+    {
+     "name": "Stuffed Garlic Bread",
+     "price": 149
+    },
+    {
+     "name": "Zingy Parcel",
+     "price": 79
+    }
+   ]
+  },
+  {
+   "group": "Cafe Specials",
+   "name": "Add-ons",
+   "items": [
+    {
+     "name": "Cheese Burst",
+     "price": 59
+    },
+    {
+     "name": "Topping",
+     "price": 49
+    }
+   ]
+  },
+  {
+   "group": "Chinese & Quick Bites",
+   "name": "Indo-Chinese",
+   "items": [
+    {
+     "name": "Chilli Garlic Noodles",
+     "price": 129
+    },
+    {
+     "name": "Crispy Corn",
+     "price": 189
+    },
+    {
+     "name": "Hakka Noodles",
+     "price": 129
+    },
+    {
+     "name": "Honey Chilli Cauliflower",
+     "price": 219
+    },
+    {
+     "name": "Honey Chilli Potato",
+     "price": 179
+    },
+    {
+     "name": "Veg Cheese Chilli",
+     "price": 269
+    },
+    {
+     "name": "Veg Manchurian (Dry/Gravy)",
+     "price": 179
+    },
+    {
+     "name": "Veg Noodles",
+     "price": 119
+    },
+    {
+     "name": "Veg Spring Roll",
+     "price": 149
+    }
+   ]
+  },
+  {
+   "group": "Chinese & Quick Bites",
+   "name": "Maggi",
+   "items": [
+    {
+     "name": "Maggi with Cheese Slice",
+     "price": 79
+    },
+    {
+     "name": "Plain Maggi",
+     "price": 59
+    },
+    {
+     "name": "Veg Maggi",
+     "price": 69
+    }
+   ]
+  },
+  {
+   "group": "Chinese & Quick Bites",
+   "name": "Tacos",
+   "items": [
+    {
+     "name": "Mexican Taco",
+     "price": 149
+    },
+    {
+     "name": "Taco",
+     "price": 129
+    }
+   ]
+  },
+  {
+   "group": "Chinese & Quick Bites",
+   "name": "Soups",
+   "items": [
+    {
+     "name": "Hot & Sour Soup",
+     "price": 79
+    },
+    {
+     "name": "Manchow Soup",
+     "price": 99
+    },
+    {
+     "name": "Mix Veg Soup",
+     "price": 79
+    },
+    {
+     "name": "Veg Noodles Soup",
+     "price": 99
+    },
+    {
+     "name": "Veg Sweet Corn Soup",
+     "price": 79
+    }
+   ]
+  },
+  {
+   "group": "Chinese & Quick Bites",
+   "name": "Quick Bites",
+   "items": [
+    {
+     "name": "Cheese Fingers",
+     "price": 119
+    },
+    {
+     "name": "Corn Nuggets",
+     "price": 99
+    },
+    {
+     "name": "Garlic Pops 10 Pcs",
+     "price": 79
+    },
+    {
+     "name": "Hara Bhara Kebab",
+     "price": 119
+    },
+    {
+     "name": "Loaded Nachos",
+     "price": 129
+    },
+    {
+     "name": "Potato Wedges",
+     "price": 139
+    }
+   ]
+  },
+  {
+   "group": "Healthy Choices",
+   "name": "Salads",
+   "items": [
+    {
+     "name": "Healthy Paneer Veg Salad",
+     "price": 169
+    },
+    {
+     "name": "Healthy Veg Salad",
+     "price": 149
+    }
+   ]
+  },
+  {
+   "group": "Beverages",
+   "name": "Hot Beverages",
+   "items": [
+    {
+     "name": "Cafe Coffee",
+     "price": 79
+    },
+    {
+     "name": "Filter Coffee",
+     "price": 79
+    },
+    {
+     "name": "Special Chai",
+     "price": 29
+    }
+   ]
+  },
+  {
+   "group": "Beverages",
+   "name": "Cold Coffee",
+   "items": [
+    {
+     "name": "Chocolate Coffee",
+     "price": 119
+    },
+    {
+     "name": "Cold Coffee",
+     "price": 119
+    },
+    {
+     "name": "KitKat Mud",
+     "price": 149
+    },
+    {
+     "name": "Oreo Mud",
+     "price": 149
+    }
+   ]
+  },
+  {
+   "group": "Beverages",
+   "name": "Shakes",
+   "items": [
+    {
+     "name": "Blackcurrant Shake",
+     "price": 119
+    },
+    {
+     "name": "Blueberry Shake",
+     "price": 119
+    },
+    {
+     "name": "Butterscotch Shake",
+     "price": 119
+    },
+    {
+     "name": "Chocolate Shake",
+     "price": 119
+    },
+    {
+     "name": "KitKat Shake",
+     "price": 119
+    },
+    {
+     "name": "Oreo Shake",
+     "price": 119
+    },
+    {
+     "name": "Pista Shake",
+     "price": 119
+    },
+    {
+     "name": "Strawberry Shake",
+     "price": 119
+    },
+    {
+     "name": "Vanilla Shake",
+     "price": 119
+    }
+   ]
+  },
+  {
+   "group": "Beverages",
+   "name": "Coolers & Refreshers",
+   "items": [
+    {
+     "name": "Blackcurrant",
+     "price": 129
+    },
+    {
+     "name": "Blue Lagoon",
+     "price": 109
+    },
+    {
+     "name": "Blue Sunrise",
+     "price": 119
+    },
+    {
+     "name": "Coke with Ice",
+     "price": 29
+    },
+    {
+     "name": "Fresh Lime",
+     "price": 69
+    },
+    {
+     "name": "Green Apple",
+     "price": 119
+    },
+    {
+     "name": "Jeera Lassi",
+     "price": 69
+    },
+    {
+     "name": "Lychee Shot",
+     "price": 129
+    },
+    {
+     "name": "Mango Lassi",
+     "price": 99
+    },
+    {
+     "name": "Sprite with Ice",
+     "price": 29
+    },
+    {
+     "name": "Sweet Lassi",
+     "price": 69
+    },
+    {
+     "name": "Virgin Mojito",
+     "price": 109
+    },
+    {
+     "name": "Watermelon",
+     "price": 119
+    }
+   ]
+  },
+  {
+   "group": "Desserts",
+   "name": "Ice Cream",
+   "items": [
+    {
+     "name": "Butterscotch Fudge",
+     "price": 139
+    },
+    {
+     "name": "Chocolate Fudge",
+     "price": 129
+    },
+    {
+     "name": "Mango Fudge",
+     "price": 129
+    },
+    {
+     "name": "Strawberry Fudge",
+     "price": 129
+    },
+    {
+     "name": "Vanilla Fudge",
+     "price": 129
+    }
+   ]
+  },
+  {
+   "group": "Desserts",
+   "name": "Waffles",
+   "items": [
+    {
+     "name": "Caramel Crunch",
+     "price": 109
+    },
+    {
+     "name": "Triple Mix",
+     "price": 119
+    },
+    {
+     "name": "White Chocolate",
+     "price": 109
+    }
+   ]
+  }
+ ]
+}
