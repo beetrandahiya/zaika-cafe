@@ -111,9 +111,9 @@ else:
 if K == 'palm':
     nm = glow('#FF4F77', 9)
     for i, y in enumerate((2.0, 1.62)): pass
-def neon(k, at, w, rot=(0, 0, 0)): letters(LJ[k], at, w, {'a': glow('#FF6F8C', 2.4)}, .012, .004, rot)
+def neon(k, at, w, rot=(0, 0, 0)): letters(LJ[k], at, w, {'a': glow('#FF3F70', 1.7)}, .008, .0006, rot)
 bx, by, bz_ = -2.62, 2.05, -D + .02
-if K == 'palm': neon('palm-neon0', (bx - .08, 2.4, bz_), 1.35); neon('palm-neon1', (bx + .02, 1.8, bz_), 1.5)
+if K == 'palm': neon('palm-neon0', (bx - .1, 2.16, bz_), 1.35); neon('palm-neon1', (bx - .06, 1.68, bz_), 1.45)
 elif K == 'chain': letters(LJ['chain-mark'], (bx, by, bz_), 1.25, {'a': glow('#FFF1DA', 1.0), 'b': glow('#FFB51B', 1.2)}, .06)
 elif K == 'source': letters(LJ['source'], (bx, by, bz_), 1.6, {'a': black, 'b': paint('#4F7A36')}, .04)
 elif K == 'bowl': letters(LJ['bowl'], (bx, by, bz_), 1.45, {'a': paint('#F6F3E6'), 'b': paint('#C9E265')}, .05)

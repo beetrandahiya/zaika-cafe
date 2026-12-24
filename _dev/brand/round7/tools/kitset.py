@@ -52,4 +52,4 @@ for f, at, a, k in S_:
     else: place(f, at, a, k)
 if K in ('source', 'palm', 'bowl'): palm((8.6, -1.5, -5.5), 7, 11, R_); banana((-9.5, -2, -6.5), 9, 7, R_)
 area((-11, 15, 11), 6, 3600, '#FFF2DF', (0, 1, 0)); area((14, 9, 9), 9, 700, '#E6EEFF', (0, 1, 0)); area((0, 16, -5), 8, 700, '#FFE9CC', (0, 3, -8))
-camera(13.0, 30, 17, 3, (.0, 1.95, -.9)); render(out); print('ok kit')
+camera(14.9, 30, 15, 3, (.0, 2.75, -1.1)); render(out); print('ok kit')
