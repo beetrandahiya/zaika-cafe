@@ -1,0 +1,43 @@
+# Zaika Cafe, Kalka
+
+## What this is
+The user's brother runs **Zaika Cafe** in **Kalka** (Panchkula district, Haryana; the town at the foot of the hills where the Shimla highway and the Kalka–Shimla toy train start). This repo is the cafe's whole visual world:
+
+1. **A brand.** The cafe has **no logo**. Name, mark, wordmark, colours, type, photo style, voice.
+2. **A design system** that the brother can use on his own. The user's words: "have a good design language so he can make coherent posters instead of making ugly ai posters". Posters, offers, festival specials, Instagram and WhatsApp posts, printed menus, table cards: everything he makes should come out looking like the same cafe, without a designer.
+3. **A website** that shows the menu, lets people order or reserve on WhatsApp or by phone, and shows how to find the cafe and when it's open.
+4. **Editing without us.** The brother changes menu items, prices, photos and hours himself, from his phone, without touching code.
+
+Go as far as these deserve: everything is on the table, beyond anything this file names. The list above is the outcome, not a ceiling.
+
+## What exists already
+- **The same brother's other site: Dream Heights Infratech** (repo `beetrandahiya/dhinfratech`, live at dhinfratech.in). It is the **mood for how to build**, not something to copy visually (a cafe is not a builder):
+  - plain HTML/CSS/JS, no framework; the content lives in JSON (`_dev/data/`) and a dependency-free Node generator (`_dev/tools/build.mjs` + `render.mjs`) writes the pages;
+  - real photos only, made into WebP at a few sizes; 1200×630 share images for WhatsApp previews;
+  - free commercial fonts (Fontshare / Indian Type Foundry);
+  - the design was chosen from **several working options** shown side by side (`_dev/heroes/`), and the user picked;
+  - a local admin and an online admin (a free Cloudflare Worker behind Cloudflare Access) that save edits as commits to `main`; a GitHub Action rebuilds the pages as a safety net;
+  - everything private sits under `_dev/`, which GitHub Pages never publishes.
+  Read that repo before starting. Build this one **from scratch**: take the approach, not the code.
+- **From the owner** (arriving in `_dev/inbox/`): the menu with prices, real photos, and the Google Maps / Zomato pages (links in `_dev/inbox/links.md`). Use Google Maps and Zomato for the address, hours, ratings, reviews and what people actually order there.
+
+## How we build (the user's method, from the projects they love)
+- **Copy real, invent nothing.** Every design decision is grounded in real, current work by real designers: real restaurant and cafe brands, real Indian food brands, real poster and menu systems, real type foundries, colours from named real systems. Study widely and say which real reference each option follows. Invented "themes" and anything that looks AI-made have been rejected every time: reflexive gradients, glowing blobs, uniform rounded cards everywhere, emoji as icons, hand-drawn SVG clip art, generic stock-icon logos. The personal skill `no-ai-slop` lists the tells.
+- **Options, then the user picks.** Show a few genuinely different, fully working directions (brand sheets for the logo: symbol big, lockups on light, dark and one colour, small sizes; real pages with real menu items and photos). The user chooses. Ask the user every taste question; they love being asked.
+- **Prove the risky parts small first** (for example: can the poster tool export a print-sharp file on an old Android phone?).
+- **Judge on the real device.** Most customers in Kalka will open this on a phone, often on mobile data, often from a WhatsApp link or Google Maps. The brother will edit from a phone.
+- **Make it run without us.** Free, simple, nothing to renew or babysit; it keeps working if nobody touches the code for a year.
+- **Boring tech, few dependencies.**
+- Write decisions, rejected ideas and lessons in this file as you go.
+
+## Hard rules
+- **Free only.** No paid services, subscriptions, API keys or paid ordering systems. Ordering and reservations go through WhatsApp and phone calls.
+- **No AI-generated images** for the brand, the site or the posters. Real photos of the real cafe and food; placeholders until they arrive, clearly marked.
+- Hosting: public repo `beetrandahiya/zaika-cafe`, GitHub Pages from `main` (free). A domain may come later.
+- Don't edit the dhinfratech repo.
+
+## Open questions for the user (ask, don't guess)
+- Languages on the site and posters: English, Hindi, both?
+- The brother's own taste and the feel he wants for the cafe.
+- Domain name, if he wants one.
+- Anything the inbox doesn't answer.
