@@ -147,7 +147,7 @@ elif K == 'wide': letters(LG['word'], (-1.5, fy, fz), 2.7, SM, .06); letters(LG[
 elif K == 'script': letters(LG['word'], (0, fy + .02, fz + .03), 2.15, SM, .05)
 elif K == 'tall': letters(LG['word'], (0, fy - .02, fz), 5.6 if 0 else 1.32, SM, .07, by='h')
 elif K == 'roundel': letters(LG['word'], (.0, fy, fz), 1.95, SM, .06)
-else: letters(LG['word' if K in ('bar', 'diner') else 'logo'], (0, fy, fz + .01), {'brasserie': 2.2, 'bar': 2.7, 'diner': 3.4}[K], SM, .06)
+else: letters(LG['word' if K in ('bar', 'diner') else 'logo'], (0, fy, fz + .01), {'brasserie': 2.2, 'bar': 2.0, 'diner': 3.4}[K], SM, .06)
 if K in ('brasserie', 'roundel', 'bar', 'tall', 'block', 'deco', 'bakery'):  # swan-neck lamps
     xs = (-2.2, -.75, .75, 2.2) if K != 'bakery' else (-1.9, 1.9); lm = brass if K in ('brasserie', 'roundel') else dark; ty = FT + .06 if K != 'bakery' else FT - .35
     if K == 'deco': xs = ()
@@ -168,7 +168,7 @@ if s.get('awning'):
         k = 8; V = [(x0, ay - dy, Z + .162 + dz), (x1, ay - dy, Z + .162 + dz)] + [(x1 - u * j / k, ay - dy - .13 - .07 * math.sin(math.pi * j / k), Z + .162 + dz) for j in range(k + 1)]; mesh(V, [tuple(reversed(range(len(V))))], m, False)
     for x in (-W2 + .03, 0, W2 - .03): rod((x, ay - dy, Z + .15 + dz), (x, ay - .35, Z + .16), .012, dark)
 # window lettering (vinyl)
-V = {'a': mat(c['a'] if K not in ('deco', 'bar', 'bakery') else {'deco': '#F7C234', 'bar': '#FFFCF4', 'bakery': '#FBF0D9'}[K], rough=.6, emit=.55, ecol={'deco': '#F7C234', 'bar': '#FFFCF4', 'bakery': '#FBF0D9'}.get(K, c['a']))}; V['a'] = mat('#1C3FDC', rough=.6) if K == 'wide' else V['a']; V['b'] = V['a']
+V = {'a': mat(c['a'] if K not in ('deco', 'bar', 'bakery') else {'deco': '#F7C234', 'bar': '#FFFCF4', 'bakery': '#FBF0D9'}[K], rough=.6, emit=.55, ecol={'deco': '#F7C234', 'bar': '#FFFCF4', 'bakery': '#FBF0D9'}.get(K, c['a']))}; V['a'] = mat({'wide': '#1C3FDC', 'bar': '#C71F1D'}[K], rough=.6) if K in ('wide', 'bar') else V['a']; V['b'] = V['a']
 for a, b in wins:
     if b - a > 1.2: letters(LG['mark'] if s['layout'] == 'C' else LG['word'], ((a + b) / 2 if s['layout'] == 'C' else (a + (b - a) * .25), 1.62 if not s.get('awning') else 1.42, Z + .004), .62 if s['layout'] == 'C' else 1.25, V, .001, 0, by='h' if s['layout'] == 'C' else 'w')
 # street furniture

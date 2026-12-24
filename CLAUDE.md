@@ -62,3 +62,7 @@ Go as far as these deserve: everything is on the table, beyond anything this fil
 - **Lesson:** check that the K in "Zaika" never reads as an H; joined scripts and chunky faces (Lobster, Shrikhand, Gasoek, Bowlby) failed this.
 - **For the poster tool:** once a style is picked, render its whole alphabet, digits and ₹ as cut-out pictures so the brother can type any word on his phone.
 - The brother owns the cafe and does not cook. The front board is designed later. No star dish is known.
+- **2026-12-24, feedback on round 4:** "very loud, weird designs. These are good. Keep them." Then asked for 10 **professional looking cafe designs**.
+- **Logo round 5** is in `_dev/brand/round5/` (brasserie, signature, deco house, day cafe, letter block, corner bar, seal, bakehouse, diner, big sign). Each is a full cafe: 3D shopfront, logo, bag, cup, menu, two posters, and follows a named real cafe brand. 40 options exist across five rounds. Waiting for the user's pick. Recommended from round 5: 8, the bakehouse; then 5, the letter block (easiest posters).
+- **What reads as professional to show:** one wordmark, two or three colours, applied to a believable shopfront and objects, not a logo on a flat square.
+- **Asked, not answered yet:** premium or everyday; colours the brother loves or refuses; which real cafe he'd be proud to look like.
