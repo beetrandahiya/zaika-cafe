@@ -1,0 +1,5 @@
+{"chain":{"n":1,"name":"The Z burger","bg":"#E2331F","bg2":"#FFB51B","paper":"#FFF1DA","ink":"#4A1D12","head":"#E2331F"},
+"source":{"n":2,"name":"Leaf and timber","bg":"#C08B52","bg2":"#969A8E","paper":"#F1E7D6","ink":"#2E2A22","head":"#4F6B3A"},
+"bowl":{"n":3,"name":"The full bowl","bg":"#0E4B34","bg2":"#C9E265","paper":"#F6F3E6","ink":"#0E4B34","head":"#F2583E"},
+"palm":{"n":4,"name":"The palm house","bg":"#0D3A2C","bg2":"#F7B9B4","paper":"#FDF0EB","ink":"#0D3A2C","head":"#C2524B"},
+"block":{"n":5,"name":"Block by block","bg":"#1D1D1B","bg2":"#F6B418","paper":"#F7F4EC","ink":"#1D1D1B","head":"#1F5FA8"}}
