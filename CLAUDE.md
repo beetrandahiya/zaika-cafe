@@ -41,3 +41,9 @@ Go as far as these deserve: everything is on the table, beyond anything this fil
 - The brother's own taste and the feel he wants for the cafe.
 - Domain name, if he wants one.
 - Anything the inbox doesn't answer.
+
+## Decisions and log
+- **2026-12-24, answers from the user:** English leads in the logo, Hindi (ज़ायका) is a small accent. Feel: warm and family. The food is broad: fast food, North Indian meals, chai/coffee/shakes, parathas and snacks; the menu is coming. Nothing at the cafe has to stay, so sign, colours and menu are all free to change.
+- **Inbox was empty on 2026-12-24.** Web search found no listing for a Zaika Cafe in Kalka. Zaika listings in Panchkula (Sectors 5, 9, 16), Panipat, Ranchi and Harda are **not known to be this cafe**: never take facts from them.
+- **Logo round 1** is in `_dev/brand/` (4 options: the dot, the enamel plate, the painted sign, one line). Waiting for the user's pick. Recommended: 1, the dot.
+- Kalka station's board reads कालका KALKA in red (photo on Wikipedia, 2023).
